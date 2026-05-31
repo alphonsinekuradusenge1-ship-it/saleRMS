@@ -1,0 +1,17 @@
+{
+  "name": "srms-backend",
+  "version": "1.0.0",
+  "description": "Sales Record Management System - Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node -e \"process.env.NODE_ENV='production'; require('./server')\"",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
+
